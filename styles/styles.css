@@ -1,0 +1,51 @@
+@import url("base.css");
+.target-div{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(240, 140, 192);
+}
+.target-div2{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(123, 188, 143);
+}
+.target-div3{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(249, 241, 132);
+}
+.target-div20{
+   position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(132, 216, 249); 
+}
+.game-area{
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.target-div21{
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background-color: rgb(194, 92, 252);
+  cursor: pointer;
+}
+
+.game-over{
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgb(249, 243, 194);
+  font-size: 20px;
+}
